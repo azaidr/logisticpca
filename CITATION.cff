@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "logisticpca: Logistic Principal Component Analysis for Sparse Binary Health Data"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Abouzaid
+    given-names: Reda
+year: 2026
+version: 0.3.4
+repository-code: "https://github.com/azaidr/logisticpca"
+license: MIT
+keywords:
+  - logistic PCA
+  - sparse binary data
+  - diagnosis codes
+  - health informatics
+  - dimensionality reduction
