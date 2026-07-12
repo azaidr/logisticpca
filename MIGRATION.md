@@ -93,7 +93,3 @@ CVLogisticPCA(
 ```
 
 Use `validation="row_reconstruction"` only when complete-row reconstruction is the intended estimand.
-
-## Recommended release practice
-
-Keep the `v0.3.5` Git tag and its Zenodo record unchanged. Publish 0.4.0 as a new GitHub release, PyPI release, and Zenodo version. Do not overwrite or relabel the historical 0.3.5 archive.
