@@ -1,33 +1,30 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+title: "logisticpca: Projection-Based Logistic Principal Component Analysis for Binary Data"
+message: "If you use this software, please cite the software release and the methodological reference listed below."
 type: software
-title: "logisticpca: Logistic Principal Component Analysis for Sparse Binary Health Data"
 authors:
   - family-names: Abouzaid
     given-names: Reda
-version: 0.3.4
-date-released: 2026-06-16
+version: 0.4.0
+date-released: 2026-07-12
 repository-code: "https://github.com/azaidr/logisticpca"
 url: "https://pypi.org/project/logisticpca/"
 license: MIT
 keywords:
   - logistic PCA
-  - sparse binary data
-  - binary matrix factorization
-  - diagnosis codes
-  - claims data
-  - electronic health records
-  - health informatics
+  - binary data
   - dimensionality reduction
-abstract: "logisticpca is a Python package for fitting Logistic Principal Component Analysis models to sparse binary matrices, with applications to administrative claims, electronic health record, and diagnosis-code data."
+  - health informatics
+  - diagnosis codes
 preferred-citation:
-  type: software
-  title: "logisticpca: Logistic Principal Component Analysis for Sparse Binary Health Data"
+  type: article
   authors:
-    - family-names: Abouzaid
-      given-names: Reda
-  version: 0.3.4
-  date-released: 2026-06-16
-  repository-code: "https://github.com/azaidr/logisticpca"
-  url: "https://pypi.org/project/logisticpca/"
-  license: MIT
+    - family-names: Landgraf
+      given-names: Andrew J.
+    - family-names: Lee
+      given-names: Yoonkyung
+  title: "Dimensionality reduction for binary data through the projection of natural parameters"
+  journal: "Journal of Multivariate Analysis"
+  volume: 180
+  year: 2020
+  doi: "10.1016/j.jmva.2020.104668"
